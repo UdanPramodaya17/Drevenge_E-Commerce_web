@@ -1,4 +1,3 @@
-Here is a comprehensive `README.md` template tailored for your **Drevenge E-Commerce** frontend project. It covers the features, tech stack, and setup instructions to help developers and visitors understand your repository.
 
 -----
 
